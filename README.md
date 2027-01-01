@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,65:0f2922,100:10b981&height=190&section=header&text=Segners&fontSize=54&fontColor=e6edf3&fontAlignY=38&desc=DevSecOps%20%E2%80%A2%20Infrastructure%20%26%20Security%20Administrator&descSize=16&descAlignY=58&animation=fadeIn" alt="Segners Banner" />
+  <img width="100%" src="./banner.svg" alt="Segners Banner" />
 </div>
 
 ```yaml
@@ -7,8 +7,8 @@
 user:      Segners
 role:      DevSecOps | Infrastructure & Security Administrator
 org:       @RNF-SI (Réserves Naturelles de France)
-focus:     Infrastructure, Virtualization (Proxmox / VMware), Security & Automation
-off_duty:  GameDev (Unity / C#), Physics Simulations & Server Tooling
+focus:     Infra, Virtualization (Proxmox / VMware), Security & Ops
+off_duty:  GameDev (Unity / C#), Fluid Sims & Server Tooling
 ```
 
 ---
@@ -27,11 +27,7 @@ off_duty:  GameDev (Unity / C#), Physics Simulations & Server Tooling
 
 **Infrastructure, Cloud & Ops**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux,windows,docker,azure,powershell&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linux,windows,docker,azure,powershell&theme=light" />
-  <img alt="Infrastructure, Cloud and Ops" src="https://skillicons.dev/icons?i=linux,windows,docker,azure,powershell&theme=dark" />
-</picture>
+<img src="https://skillicons.dev/icons?i=linux,windows,docker,azure,powershell&theme=dark" alt="Infrastructure, Cloud and Ops" />
 
 <br/><br/>
 
@@ -44,11 +40,7 @@ off_duty:  GameDev (Unity / C#), Physics Simulations & Server Tooling
 
 **Languages, Web & GameDev**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,go,cs,cpp,angular,react,unity,php&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,go,cs,cpp,angular,react,unity,php&theme=light" />
-  <img alt="Languages, Web and GameDev" src="https://skillicons.dev/icons?i=py,go,cs,cpp,angular,react,unity,php&theme=dark" />
-</picture>
+<img src="https://skillicons.dev/icons?i=py,go,cs,cpp,angular,react,unity,php&theme=dark" alt="Languages, Web and GameDev" />
 
 </div>
 
@@ -58,8 +50,8 @@ off_duty:  GameDev (Unity / C#), Physics Simulations & Server Tooling
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Segners/Segners/output/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Segners/Segners/output/snake.svg" />
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Segners/Segners/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Segners/segners/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Segners/segners/output/snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Segners/segners/output/snake-dark.svg" />
   </picture>
 </div>
