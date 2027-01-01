@@ -89,7 +89,7 @@
     <text x="342" y="234" class="mono" font-size="15.5">
       <tspan fill="#10b981" font-weight="600">SideLab</tspan>
       <tspan x="444" fill="#484f58">:</tspan>
-      <tspan x="466" fill="#e6edf3">Unity / C# · Fluid Simulations · Project Zomboid Tooling</tspan>
+      <tspan x="466" fill="#e6edf3">Neon Play (Steam Remote Play) · Unity/C# · PZ Tooling</tspan>
     </text>
 
     <!-- Neofetch color swatches -->
