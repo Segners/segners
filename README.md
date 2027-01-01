@@ -11,7 +11,7 @@
 
 - **Day job (`@RNF-SI`)** — Designing, securing, and automating Linux & Windows Server infrastructure, Proxmox / VMware Workstation virtualization, Docker deployments, Azure services, and open-source tooling.
 - **Security & Ops tooling** — Building lightweight utilities in Go & PowerShell ([`PachinGo`](https://github.com/Segners/PachinGo), [`IOC-GRABBER`](https://github.com/Segners/IOC-GRABBER)).
-- **Creative & side quests** — Experimenting with Unity/C# multiplayer games, fluid simulations ([`Csharp-fluid-simulator`](https://github.com/Segners/Csharp-fluid-simulator)), and self-hosted game server tools ([`PelicanProjectZomboidStudio`](https://github.com/Segners/PelicanProjectZomboidStudio)).
+- **Windows internals & gaming tooling** — Building [`neon-play`](https://github.com/Segners/neon-play) (zero-dependency C#/.NET 8 Steam Remote Play Together suite with dynamic 64-bit Steam engine scanning) and self-hosted server tools ([`PelicanProjectZomboidStudio`](https://github.com/Segners/PelicanProjectZomboidStudio)).
 
 ---
 
