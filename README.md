@@ -2,15 +2,9 @@
   <img width="100%" src="./banner.svg" alt="Segners Banner" />
 </div>
 
-```yaml
-# whoami
-user:      Segners
-role:      DevSecOps | Infrastructure & Security Administrator
-org:       @RNF-SI (Réserves Naturelles de France)
-focus:     Infra, Virtualization (Proxmox / VMware), Security & Ops
-off_duty:  GameDev (Unity / C#), Fluid Sims & Server Tooling
-```
-
+<div align="center">
+  <img width="100%" src="./whoami.svg" alt="Segners Profile Card" />
+</div>
 ---
 
 ### Focus
