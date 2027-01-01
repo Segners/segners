@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Segners neofetch profile card">
+  <defs>
+    <clipPath id="cardClip">
+      <rect width="1200" height="280" rx="14" />
+    </clipPath>
+    <radialGradient id="shieldGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="shieldFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2d24" />
+      <stop offset="100%" stop-color="#0a1614" />
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .blink { animation: blink 1.1s steps(1) infinite; }
+      .pulse { animation: pulse 2.2s ease-in-out infinite; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Card background -->
+    <rect width="1200" height="280" fill="#0d1117" />
+
+    <!-- Top console bar -->
+    <rect width="1200" height="42" fill="#161b22" />
+    <line x1="0" y1="42" x2="1200" y2="42" stroke="#21262d" stroke-width="1" />
+
+    <!-- Prompt on top bar -->
+    <text x="24" y="26" class="mono" font-size="14" font-weight="600" fill="#10b981">[ ~/segners ]</text>
+    <text x="148" y="26" class="mono" font-size="14" fill="#8b949e">$ neofetch --profile</text>
+    <rect x="326" y="14" width="8" height="15" rx="1" fill="#10b981" class="blink" />
+
+    <!-- Status pill on top right -->
+    <rect x="1062" y="10" width="114" height="22" rx="11" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-opacity="0.45" stroke-width="1" />
+    <circle cx="1079" cy="21" r="4" fill="#10b981" class="pulse" />
+    <text x="1091" y="25" class="mono" font-size="11" font-weight="700" fill="#34d399" letter-spacing="0.8">DEVSECOPS</text>
+
+    <!-- Left panel: Shield emblem -->
+    <circle cx="155" cy="158" r="98" fill="url(#shieldGlow)" />
+    <path d="M 155 82 L 214 106 L 214 156 C 214 194 186 218 155 232 C 124 218 96 194 96 156 L 96 106 Z"
+          fill="url(#shieldFill)" stroke="#10b981" stroke-width="2.5" stroke-linejoin="round" />
+    <path d="M 155 92 L 204 112 L 204 154 C 204 186 181 207 155 220 C 129 207 106 186 106 154 L 106 112 Z"
+          fill="none" stroke="#34d399" stroke-opacity="0.3" stroke-width="1" stroke-linejoin="round" />
+    <text x="155" y="168" class="mono" font-size="40" font-weight="700" fill="#34d399" text-anchor="middle">&gt;_</text>
+
+    <!-- Vertical divider -->
+    <line x1="304" y1="68" x2="304" y2="252" stroke="#21262d" stroke-width="1.5" />
+
+    <!-- Right panel: Neofetch readout -->
+    <text x="342" y="84" class="mono" font-size="18" font-weight="700">
+      <tspan fill="#10b981">segners</tspan><tspan fill="#6e7681">@</tspan><tspan fill="#34d399">rnf-si</tspan>
+    </text>
+    <line x1="342" y1="96" x2="540" y2="96" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.5" />
+
+    <!-- Key-value rows -->
+    <text x="342" y="126" class="mono" font-size="15.5">
+      <tspan fill="#10b981" font-weight="600">Role</tspan>
+      <tspan x="444" fill="#484f58">:</tspan>
+      <tspan x="466" fill="#e6edf3">DevSecOps | Infrastructure &amp; Security Administrator</tspan>
+    </text>
+
+    <text x="342" y="153" class="mono" font-size="15.5">
+      <tspan fill="#10b981" font-weight="600">Org</tspan>
+      <tspan x="444" fill="#484f58">:</tspan>
+      <tspan x="466" fill="#e6edf3">@RNF-SI  </tspan><tspan fill="#8b949e">(Réserves Naturelles de France)</tspan>
+    </text>
+
+    <text x="342" y="180" class="mono" font-size="15.5">
+      <tspan fill="#10b981" font-weight="600">Infra</tspan>
+      <tspan x="444" fill="#484f58">:</tspan>
+      <tspan x="466" fill="#e6edf3">Linux · Windows Server · Proxmox · VMware · Docker · Azure</tspan>
+    </text>
+
+    <text x="342" y="207" class="mono" font-size="15.5">
+      <tspan fill="#10b981" font-weight="600">Security</tspan>
+      <tspan x="444" fill="#484f58">:</tspan>
+      <tspan x="466" fill="#e6edf3">Hardening · Patch Management · IOC / DFIR · Automation</tspan>
+    </text>
+
+    <text x="342" y="234" class="mono" font-size="15.5">
+      <tspan fill="#10b981" font-weight="600">SideLab</tspan>
+      <tspan x="444" fill="#484f58">:</tspan>
+      <tspan x="466" fill="#e6edf3">Unity / C# · Fluid Simulations · Project Zomboid Tooling</tspan>
+    </text>
+
+    <!-- Neofetch color swatches -->
+    <rect x="342" y="250" width="28" height="10" rx="3" fill="#21262d" />
+    <rect x="376" y="250" width="28" height="10" rx="3" fill="#064e3b" />
+    <rect x="410" y="250" width="28" height="10" rx="3" fill="#047857" />
+    <rect x="444" y="250" width="28" height="10" rx="3" fill="#059669" />
+    <rect x="478" y="250" width="28" height="10" rx="3" fill="#10b981" />
+    <rect x="512" y="250" width="28" height="10" rx="3" fill="#34d399" />
+    <rect x="546" y="250" width="28" height="10" rx="3" fill="#e6edf3" />
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="1198" height="278" rx="13" fill="none" stroke="#30363d" stroke-width="1.5" />
+</svg>
