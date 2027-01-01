@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Segners - DevSecOps, Infrastructure and Security Administrator">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="60%" stop-color="#0c201b" />
+      <stop offset="100%" stop-color="#0f3529" />
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#10b981" stroke-opacity="0.08" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="220" rx="16" fill="url(#bg)" />
+  <rect width="1200" height="220" rx="16" fill="url(#grid)" />
+  <rect width="1200" height="220" rx="16" fill="url(#glow)" />
+  <rect x="1" y="1" width="1198" height="218" rx="15" fill="none" stroke="#10b981" stroke-opacity="0.35" stroke-width="1.5" />
+
+  <!-- Terminal dots -->
+  <circle cx="36" cy="30" r="6" fill="#ff5f56" opacity="0.85" />
+  <circle cx="56" cy="30" r="6" fill="#ffbd2e" opacity="0.85" />
+  <circle cx="76" cy="30" r="6" fill="#10b981" opacity="0.9" />
+
+  <!-- Terminal prompt -->
+  <text x="64" y="88" fill="#10b981" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="600">
+    segners@rnf-si:~$ whoami
+  </text>
+
+  <!-- Main Title -->
+  <text x="64" y="146" fill="#f0f6fc" font-family="'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="56" font-weight="700" letter-spacing="-1">
+    Segners
+  </text>
+
+  <!-- Subtitle -->
+  <text x="66" y="182" fill="#9ca3af" font-family="'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="400">
+    DevSecOps  •  Infrastructure &amp; Security Administrator
+  </text>
+
+  <!-- Right subtle accent bar -->
+  <rect x="1136" y="64" width="4" height="92" rx="2" fill="#10b981" opacity="0.65" />
+</svg>
