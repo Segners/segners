@@ -5,6 +5,7 @@
 <div align="center">
   <img width="100%" src="./whoami.svg" alt="Segners Profile Card" />
 </div>
+
 ---
 
 ### Focus
